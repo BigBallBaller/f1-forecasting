@@ -1,0 +1,15 @@
+fastf1==3.3.9
+requests==2.32.3
+pandas==2.2.2
+numpy==1.26.4
+statsmodels==0.14.2
+scikit-learn==1.5.1
+xgboost==2.1.1
+optuna==3.6.1
+shap==0.45.1
+streamlit==1.36.0
+matplotlib==3.9.1
+seaborn==0.13.2
+plotly==5.22.0
+scipy==1.13.1
+python-dotenv==1.0.1
